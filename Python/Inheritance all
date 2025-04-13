@@ -1,0 +1,59 @@
+# class Parent():
+#     def void1(self):
+#         print("parent class method")
+        
+
+# class parent1(Parent):
+#     def void2(self):
+      
+#         print("parent1 class method")
+# class child(parent1):
+#     def void3(self):
+      
+#         print("child class method")
+        
+# f=child()
+# f.void1()
+# f.void2()
+# f.void3()
+
+
+# class Father():
+#     def void1(self):
+#         print("Father")
+        
+
+# class Mother():
+#     def void2(self):
+      
+#         print("mother")
+
+# class child(Father,Mother):
+#     def void3(self):
+#       print("child    ")
+        
+# f=child()
+# f.void1()
+# f.void2()
+# f.void3()
+
+class Parent():
+    def void1(self):
+        print("I am parent ")
+        
+
+class Boy(Parent):
+    def void2(self):
+      
+        print("I am boy")
+
+class Girl(Parent):
+    def void3(self):
+      print("I am girl ")
+        
+f=Boy()
+u=Girl()
+f.void1()
+f.void2()
+u.void3()
+u.void1()

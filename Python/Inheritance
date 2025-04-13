@@ -1,0 +1,19 @@
+class mike():
+    def void(self):
+        a = input("enter the value: ")
+        b=input("enter the value: ")
+        c=a+b
+        print(c)
+        
+#bf= mike()
+#bf.void()
+class mike1(mike):
+    def voide(self):
+       # a = input("enter the value: ")
+       # b=input("enter the value: ")
+       # c=a+b
+        print("hello")
+        
+f= mike1()
+f.voide()
+f.void()

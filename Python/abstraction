@@ -1,0 +1,31 @@
+# class Parent():
+#   def add(self):
+#     __a=10
+#     _b=20
+#     c=__a+_b
+#     # c=("hi")
+#     print(c)
+# # r=Parent()
+# # r.add()
+# class hi(Parent):
+#   def sum(self):
+#     print("hrnog")
+#     print(self._b)
+#     print(self.__a)
+# p=hi()
+# p.sum()
+# p.add()
+
+class mike():
+    def __init__(self) -> None:
+        self.__a=100
+        self._b=20
+        print(self.__a)
+        print(self._b)
+class Varun(mike):
+    def var(self):
+        # print(self.__a) // protected variable cannot be accessable in different class
+        print(self._b)
+g=Varun()
+g.var()
+g.__init__()

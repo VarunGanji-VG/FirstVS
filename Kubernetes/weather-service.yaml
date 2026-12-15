@@ -1,0 +1,28 @@
+apiversion: apps/v1
+kind: Deployment
+metadata: 
+  name: weather-service-Deployment
+  labels:
+      app: breazyweather
+spec: 
+  replicas: 3
+  selector:
+    matchLabels:
+      app: breazyweather
+  template:
+    metadata:
+      labels:
+        app: breazyweather
+    spec:
+      containers:
+      - name: breazyweather
+        image: breazyweather:latest
+        ports:
+        - containerPort: 8080
+        resources:
+          requests:
+            memory: "64Mi"
+            cpu: "250m"
+          limits:
+            memory: "128Mi"
+            cpu: "500m"

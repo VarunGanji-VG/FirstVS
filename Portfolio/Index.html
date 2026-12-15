@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Varun Ganji | Site Reliability Engineer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    * { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; }
+
+    .grid-bg {
+      background-image:
+        linear-gradient(rgba(99,102,241,.10) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(99,102,241,.10) 1px, transparent 1px);
+      background-size: 54px 54px;
+    }
+
+    .hero-glow {
+      background:
+        radial-gradient(circle at 78% 22%, rgba(99,102,241,.35), transparent 34%),
+        radial-gradient(circle at 18% 68%, rgba(14,165,233,.16), transparent 30%),
+        #050816;
+    }
+
+    .glass {
+      background: rgba(255,255,255,.065);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(255,255,255,.12);
+    }
+
+    .card-hover { transition: all .25s ease; }
+    .card-hover:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 24px 70px rgba(79,70,229,.22);
+    }
+
+    .chip {
+      border: 1px solid rgba(129,140,248,.30);
+      background: rgba(79,70,229,.12);
+      color: #c7d2fe;
+    }
+  </style>
+</head>
+
+<body class="bg-[#050816] text-white">
+
+  <!-- NAVBAR -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-[#050816]/85 backdrop-blur-xl border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3 font-bold">
+        <span class="w-11 h-11 rounded-2xl bg-gradient-to-br from-indigo-500 to-sky-500 text-white flex items-center justify-center shadow-lg shadow-indigo-500/30">VG</span>
+        <span class="text-white">Varun Ganji</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-300">
+        <a href="#about" class="hover:text-indigo-300">About</a>
+        <a href="#experience" class="hover:text-indigo-300">Experience</a>
+        <a href="#skills" class="hover:text-indigo-300">Skills</a>
+        <a href="#projects" class="hover:text-indigo-300">Projects</a>
+        <a href="#education" class="hover:text-indigo-300">Education</a>
+        <a href="#contact" class="hover:text-indigo-300">Contact</a>
+      </nav>
+
+      <a href="./Site%20Reliability%20Engineer.pdf" download class="rounded-xl bg-indigo-600 px-5 py-3 text-white text-sm font-bold shadow-lg shadow-indigo-500/30 hover:bg-indigo-700">
+        ⬇ Download Resume
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="min-h-screen pt-28 grid-bg hero-glow relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6 py-16 grid lg:grid-cols-2 gap-14 items-center">
+      <div>
+        <p class="text-indigo-300 font-bold text-lg mb-4">Hi, I’m</p>
+        <h1 class="text-6xl md:text-8xl font-black leading-[.92] tracking-tight">
+          Varun <br><span class="text-indigo-400">Ganji</span>
+        </h1>
+        <h2 class="mt-6 text-2xl md:text-3xl font-extrabold text-indigo-300">
+          Site Reliability Engineer | DevOps Engineer
+        </h2>
+        <p class="mt-6 max-w-2xl text-lg leading-8 text-slate-300">
+          Building reliable, scalable and secure cloud infrastructure. Experienced in Kubernetes, AWS, CI/CD, monitoring, and automation to improve reliability, performance, and reduce incident response time.
+        </p>
+
+        <div class="mt-9 flex flex-wrap gap-5">
+          <a href="#projects" class="rounded-xl bg-indigo-600 px-8 py-4 font-bold shadow-lg shadow-indigo-500/30 hover:bg-indigo-700">See My Work</a>
+          <a href="mailto:itsvarunganji7@gmail.com" class="rounded-xl border border-white/25 px-8 py-4 font-bold hover:bg-white/10">Contact Me</a>
+          <a href="mailto:itsvarunganji7@gmail.com?subject=Schedule%20a%20Call&body=Hi%20Varun,%20I%20would%20like%20to%20schedule%20a%20call%20with%20you."
+             class="rounded-xl border border-white/25 px-8 py-4 font-bold hover:bg-white/10">
+             Schedule a Call</a>
+        </div>
+
+        <div class="mt-8 flex flex-wrap gap-6 text-sm text-slate-300">
+          <span>📍 Salt Lake City, UT</span>
+          <a href="mailto:itsvarunganji7@gmail.com" class="hover:text-white">✉️ itsvarunganji7@gmail.com</a>
+          <a href="https://www.linkedin.com/in/varun-ganji-a473761a4" target="_blank" class="hover:text-white">LinkedIn</a>
+          <a href="https://github.com/VarunGanji-VG" target="_blank" class="hover:text-white">GitHub</a>
+        </div>
+      </div>
+
+      <div class="flex justify-center lg:justify-end relative">
+        <div class="absolute w-[420px] h-[420px] rounded-full bg-indigo-600/20 blur-3xl"></div>
+        <div class="relative w-full max-w-md rounded-[1.5rem] overflow-hidden glass shadow-2xl shadow-indigo-500/25">
+          <div class="relative h-[430px] bg-gradient-to-br from-slate-900 to-slate-950 flex items-center justify-center overflow-hidden">
+            <picture>
+              <!-- If you add a WebP or JPG, the browser will prefer those; SVG acts as an immediate lightweight fallback -->
+              <source type="image/webp" srcset="profile.webp 1x, profile@2x.webp 2x" />
+              <img
+                src="profile.jpg"
+                onerror="this.onerror=null;this.src='profile.svg'"
+                alt="Varun Ganji — Site Reliability Engineer"
+                width="720"
+                height="720"
+                loading="lazy"
+                decoding="async"
+                class="w-full h-full object-cover object-center"
+              />
+            </picture>
+            <div class="absolute inset-0 bg-gradient-to-t from-[#050816] via-transparent to-transparent"></div>
+            <div class="absolute bottom-5 left-5 right-5 bg-black/55 backdrop-blur-md px-5 py-4 rounded-2xl border border-indigo-400/40">
+              <h3 class="text-2xl font-black">Varun Ganji</h3>
+              <p class="text-indigo-300 font-semibold">SRE / DevOps Engineer</p>
+            </div>
+            <div class="absolute right-5 bottom-28 bg-black/70 backdrop-blur-md px-5 py-3 rounded-2xl border border-indigo-400/50 shadow-lg shadow-indigo-500/20">
+              <p class="text-2xl font-black text-white">4+</p>
+              <p class="text-sm text-slate-300">Years Experience</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- METRICS -->
+    <div class="max-w-7xl mx-auto px-6 pb-16">
+      <div class="glass rounded-2xl p-6 grid md:grid-cols-4 gap-6">
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 rounded-full bg-indigo-500/20 flex items-center justify-center">🛡️</div>
+          <div><h3 class="text-2xl font-black">99.9%</h3><p class="text-slate-300 text-sm">System Uptime Focus</p></div>
+        </div>
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 rounded-full bg-indigo-500/20 flex items-center justify-center">⚡</div>
+          <div><h3 class="text-2xl font-black">50%+</h3><p class="text-slate-300 text-sm">Faster Incident Recovery</p></div>
+        </div>
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 rounded-full bg-indigo-500/20 flex items-center justify-center">☁️</div>
+          <div><h3 class="text-2xl font-black">Cloud</h3><p class="text-slate-300 text-sm">AWS & Azure</p></div>
+        </div>
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 rounded-full bg-indigo-500/20 flex items-center justify-center">⚙️</div>
+          <div><h3 class="text-2xl font-black">SRE</h3><p class="text-slate-300 text-sm">Kubernetes & Automation</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT + EXPERIENCE -->
+  <section id="about" class="py-20 bg-[#071020]">
+    <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-3 gap-8">
+      <div class="lg:col-span-1">
+        <p class="text-indigo-400 font-bold mb-3">About Me</p>
+        <h2 class="text-4xl font-black leading-tight">Engineering for Reliability at Scale</h2>
+        <p class="mt-6 text-slate-300 leading-8">
+          Site Reliability Engineer with 4+ years of experience supporting high-availability containerized cloud environments. Skilled in Kubernetes, Docker, AWS, CI/CD, monitoring, infrastructure recovery, and production troubleshooting.
+        </p>
+        <p class="mt-4 text-slate-300 leading-8">
+          Strong hands-on background in terminal-driven debugging, incident response, root cause analysis, and automation using Python and Bash.
+        </p>
+      </div>
+
+      <div id="experience" class="lg:col-span-2">
+        <div class="flex justify-between items-center mb-5">
+          <p class="text-indigo-400 font-bold">Professional Experience</p>
+          <a href="#experience" class="hidden md:inline-block border border-indigo-400/40 rounded-xl px-4 py-2 text-sm text-indigo-300">View All Experience</a>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6">
+          <div class="glass rounded-2xl p-6 card-hover">
+            <h3 class="text-xl font-black">DevOps / Site Reliability Engineer</h3>
+            <p class="text-indigo-300 font-semibold">T-Mobile · Client via Aeronace</p>
+            <p class="text-slate-400 text-sm mt-2">May 2024 – Present · Texas / Remote</p>
+            <ul class="mt-5 list-disc ml-5 text-slate-300 leading-7 text-sm">
+              <li>Maintain Kubernetes/EKS production environments.</li>
+              <li>Troubleshoot runtime issues using logs, metrics, and Linux diagnostics.</li>
+              <li>Automate health checks and recovery workflows using Python and Bash.</li>
+              <li>Improve deployment reliability through Jenkins and GitHub Actions.</li>
+            </ul>
+            <div class="mt-5 flex flex-wrap gap-2 text-xs font-bold">
+              <span class="chip px-3 py-2 rounded-lg">Kubernetes</span><span class="chip px-3 py-2 rounded-lg">AWS</span><span class="chip px-3 py-2 rounded-lg">Jenkins</span><span class="chip px-3 py-2 rounded-lg">Python</span>
+            </div>
+          </div>
+
+          <div class="glass rounded-2xl p-6 card-hover">
+            <h3 class="text-xl font-black">Production Support Engineer</h3>
+            <p class="text-indigo-300 font-semibold">Tech Mahindra · Thomson Reuters</p>
+            <p class="text-slate-400 text-sm mt-2">Feb 2021 – Dec 2023 · India</p>
+            <ul class="mt-5 list-disc ml-5 text-slate-300 leading-7 text-sm">
+              <li>Supported AWS and on-prem infrastructure across PROD, PPE, and DR.</li>
+              <li>Monitored systems using Datadog and CloudWatch.</li>
+              <li>Resolved P1–P5 incidents using ServiceNow and RCA methods.</li>
+              <li>Executed deployments with verification and rollback readiness.</li>
+            </ul>
+            <div class="mt-5 flex flex-wrap gap-2 text-xs font-bold">
+              <span class="chip px-3 py-2 rounded-lg">AWS</span><span class="chip px-3 py-2 rounded-lg">Datadog</span><span class="chip px-3 py-2 rounded-lg">CloudWatch</span><span class="chip px-3 py-2 rounded-lg">ServiceNow</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="py-20 bg-[#050816]">
+    <div class="max-w-7xl mx-auto px-6">
+      <p class="text-indigo-400 font-bold mb-5">Technical Skills</p>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="glass rounded-2xl p-6 card-hover"><h3 class="font-black mb-4">☁️ Cloud & Infrastructure</h3><div class="flex flex-wrap gap-2 text-xs font-bold"><span class="chip px-3 py-2 rounded-lg">AWS</span><span class="chip px-3 py-2 rounded-lg">EC2</span><span class="chip px-3 py-2 rounded-lg">S3</span><span class="chip px-3 py-2 rounded-lg">IAM</span><span class="chip px-3 py-2 rounded-lg">VPC</span><span class="chip px-3 py-2 rounded-lg">Azure</span></div></div>
+        <div class="glass rounded-2xl p-6 card-hover"><h3 class="font-black mb-4">⚙️ DevOps & Automation</h3><div class="flex flex-wrap gap-2 text-xs font-bold"><span class="chip px-3 py-2 rounded-lg">Jenkins</span><span class="chip px-3 py-2 rounded-lg">GitHub Actions</span><span class="chip px-3 py-2 rounded-lg">Terraform</span><span class="chip px-3 py-2 rounded-lg">Docker</span><span class="chip px-3 py-2 rounded-lg">Kubernetes</span></div></div>
+        <div class="glass rounded-2xl p-6 card-hover"><h3 class="font-black mb-4">📊 Monitoring & Observability</h3><div class="flex flex-wrap gap-2 text-xs font-bold"><span class="chip px-3 py-2 rounded-lg">Datadog</span><span class="chip px-3 py-2 rounded-lg">CloudWatch</span><span class="chip px-3 py-2 rounded-lg">Prometheus</span><span class="chip px-3 py-2 rounded-lg">Grafana</span><span class="chip px-3 py-2 rounded-lg">ELK</span></div></div>
+        <div class="glass rounded-2xl p-6 card-hover"><h3 class="font-black mb-4">💻 Languages & Tools</h3><div class="flex flex-wrap gap-2 text-xs font-bold"><span class="chip px-3 py-2 rounded-lg">Python</span><span class="chip px-3 py-2 rounded-lg">Bash</span><span class="chip px-3 py-2 rounded-lg">Linux</span><span class="chip px-3 py-2 rounded-lg">Git</span><span class="chip px-3 py-2 rounded-lg">DNS</span><span class="chip px-3 py-2 rounded-lg">TCP/IP</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS + EDUCATION -->
+  <section id="projects" class="py-20 bg-[#071020]">
+    <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-3 gap-8">
+      <div class="lg:col-span-2">
+        <div class="flex justify-between items-center mb-5">
+          <p class="text-indigo-400 font-bold">Featured Projects</p>
+          <a href="https://github.com/VarunGanji-VG" target="_blank" class="border border-indigo-400/40 rounded-xl px-4 py-2 text-sm text-indigo-300">View GitHub</a>
+        </div>
+        <div class="grid md:grid-cols-2 gap-6">
+          <div class="glass rounded-2xl p-6 card-hover">
+            <h3 class="text-xl font-black">Kubernetes Monitoring Stack</h3>
+            <p class="mt-4 text-slate-300 leading-7 text-sm">Deployed a monitoring stack using Prometheus and Grafana for Kubernetes workloads, including pod health, CPU, memory, and alerting dashboards.</p>
+            <div class="mt-5 flex flex-wrap gap-2 text-xs font-bold"><span class="chip px-3 py-2 rounded-lg">Kubernetes</span><span class="chip px-3 py-2 rounded-lg">Prometheus</span><span class="chip px-3 py-2 rounded-lg">Grafana</span></div>
+          </div>
+          <div class="glass rounded-2xl p-6 card-hover">
+            <h3 class="text-xl font-black">CI/CD Pipeline Automation</h3>
+            <p class="mt-4 text-slate-300 leading-7 text-sm">Designed and implemented CI/CD workflows using Jenkins and GitHub Actions for automated build, test, deployment, and rollback-friendly release practices.</p>
+            <div class="mt-5 flex flex-wrap gap-2 text-xs font-bold"><span class="chip px-3 py-2 rounded-lg">Jenkins</span><span class="chip px-3 py-2 rounded-lg">GitHub Actions</span><span class="chip px-3 py-2 rounded-lg">Docker</span></div>
+          </div>
+          <div class="glass rounded-2xl p-6 card-hover md:col-span-2">
+            <h3 class="text-xl font-black">System Health Automation</h3>
+            <p class="mt-4 text-slate-300 leading-7 text-sm">Created Python and Bash scripts for log parsing, health checks, service validation, and repeatable recovery workflows to reduce manual troubleshooting effort.</p>
+            <div class="mt-5 flex flex-wrap gap-2 text-xs font-bold"><span class="chip px-3 py-2 rounded-lg">Python</span><span class="chip px-3 py-2 rounded-lg">Bash</span><span class="chip px-3 py-2 rounded-lg">Linux</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="education">
+        <p class="text-indigo-400 font-bold mb-5">Education</p>
+        <div class="space-y-5">
+          <div class="glass rounded-2xl p-6 card-hover">
+            <h3 class="font-black text-lg">MS in Computer Science</h3>
+            <p class="text-indigo-300 font-semibold">Campbellsville University</p>
+            <p class="text-slate-400 text-sm mt-2">Kentucky · Aug 2025</p>
+          </div>
+          <div class="glass rounded-2xl p-6 card-hover">
+            <h3 class="font-black text-lg">B.Tech in Computer Science & Engineering</h3>
+            <p class="text-indigo-300 font-semibold">Vignan Institute of Technology and Sciences</p>
+            <p class="text-slate-400 text-sm mt-2">India · June 2021</p>
+          </div>
+          <div class="glass rounded-2xl p-6 card-hover">
+            <h3 class="font-black text-lg">Certifications</h3>
+            <p class="text-slate-300 mt-3">Google Associate Cloud Engineer</p>
+            <p class="text-slate-300">Microsoft Azure Fundamentals</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / FOOTER -->
+  <footer id="contact" class="bg-[#050816] text-white py-14 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-10">
+      <div>
+        <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-indigo-500 to-sky-500 text-white flex items-center justify-center font-black">VG</div>
+        <h3 class="text-2xl font-black mt-5">Varun Ganji</h3>
+        <p class="text-slate-400 mt-3">SRE / DevOps Engineer building reliable cloud infrastructure.</p>
+      </div>
+      <div>
+        <h4 class="font-black mb-4">Contact</h4>
+        <p class="text-slate-400">itsvarunganji7@gmail.com</p>
+        <p class="text-slate-400">Salt Lake City, UT</p>
+        <a href="https://www.linkedin.com/in/varun-ganji-a473761a4" target="_blank" class="block text-indigo-300 mt-3">LinkedIn</a>
+        <a href="https://github.com/VarunGanji-VG" target="_blank" class="block text-indigo-300 mt-1">GitHub</a>
+      </div>
+      <div>
+        <h4 class="font-black mb-4">Quick Links</h4>
+        <div class="grid gap-2 text-slate-400">
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#education">Education</a>
+        </div>
+      </div>
+    </div>
+    <p class="text-center text-slate-500 mt-12">© 2026 Varun Ganji. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,37 @@
+# IDE
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Dependencies
+node_modules/
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+credentials.json
+kubeconfig
+.kube/
+.aws/
+secret.yaml
+secret.yml
+secrets.yaml
+secrets.yml
+
+# Terraform
+.terraform/
+*.tfstate*
+*.tfvars
+*.tfvars.json
+*.tfplan
+
+# Temporary files
+*.log
+*.tmp
